@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "centex-mcp-site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "3457", "--directory", "/Users/yingen/Documents/Lemon's Coding/centex-website-mcp"],
+      "port": 3457
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centex 2027 — Women's College Ultimate Frisbee Tournament</title>
+  <meta name="description" content="Centex is a women's college ultimate frisbee tournament hosted by UT Austin. March 20–21, 2027 in Austin, TX. 20+ teams, two tiers." />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Centex home">
+        <div class="nav__logo-mark" aria-hidden="true">C*</div>
+        <span class="nav__logo-text">Centex</span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="index.html">About</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li>
+          <a href="register.html" class="btn btn--accent nav__cta">Register Your Team</a>
+        </li>
+      </ul>
+
+      <button class="nav__toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__drawer" id="mobile-drawer" role="navigation">
+      <a href="index.html">About</a>
+      <a href="register.html">Register</a>
+      <a href="register.html" class="btn btn--accent">Register Your Team</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <header class="hero" aria-label="Hero">
+    <div class="hero__banner" aria-hidden="true">
+      <img
+        src="img/hero-banner.jpg"
+        alt=""
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="photo-placeholder" style="display:none;">
+        <span>[PHOTO: Centex action shot]<br>img/hero-banner.jpg</span>
+      </div>
+      <div class="hero__banner-overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" data-reveal>
+        Cen<em>tex</em><br>2027
+      </h1>
+      <p class="hero__sub" data-reveal data-delay="0.1">women's college ultimate frisbee</p>
+      <div class="hero__meta" data-reveal data-delay="0.2">
+        <span class="hero__meta-chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          March 20–21, 2027
+        </span>
+        <span class="hero__meta-chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          Austin, TX
+        </span>
+        <span class="hero__meta-chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          20+ Teams
+        </span>
+        <span class="hero__meta-chip">2 Tiers</span>
+      </div>
+      <div class="hero__cta" data-reveal data-delay="0.3">
+        <a href="register.html" class="btn btn--accent">Register Your Team</a>
+        <a href="#about" class="btn btn--outline-white">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span class="ticker__item">March 20–21, 2027</span>
+      <span class="ticker__item">Austin, TX</span>
+      <span class="ticker__item">20+ Teams</span>
+      <span class="ticker__item">Competitive Tier</span>
+      <span class="ticker__item">Recreational Tier</span>
+      <span class="ticker__item">Women's College Ultimate</span>
+      <span class="ticker__item">Hosted by UT Austin</span>
+      <span class="ticker__item">Register Now</span>
+      <span class="ticker__item">March 20–21, 2027</span>
+      <span class="ticker__item">Austin, TX</span>
+      <span class="ticker__item">20+ Teams</span>
+      <span class="ticker__item">Competitive Tier</span>
+      <span class="ticker__item">Recreational Tier</span>
+      <span class="ticker__item">Women's College Ultimate</span>
+      <span class="ticker__item">Hosted by UT Austin</span>
+      <span class="ticker__item">Register Now</span>
+    </div>
+  </div>
+
+  <!-- ===================== STATS BAND ===================== -->
+  <section aria-label="Tournament stats" class="stats-band">
+    <div class="container stats-band__inner">
+      <div class="stat" data-reveal>
+        <div class="stat__number" data-count="20" data-suffix="+">20+</div>
+        <div class="stat__label">Teams</div>
+      </div>
+      <div class="stat" data-reveal data-delay="0.1">
+        <div class="stat__number" data-count="2">2</div>
+        <div class="stat__label">Tiers</div>
+      </div>
+      <div class="stat" data-reveal data-delay="0.2">
+        <div class="stat__number" data-count="2">2</div>
+        <div class="stat__label">Days of Play</div>
+      </div>
+      <div class="stat" data-reveal data-delay="0.3">
+        <div class="stat__number" data-count="10" data-suffix="+">10+</div>
+        <div class="stat__label">Years Running</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text" data-reveal>
+          <span class="tag">About the Tournament</span>
+          <h2 class="section-title" id="about-heading">What is Centex?</h2>
+
+          <p class="about__body">
+            Centex is an annual women's college ultimate frisbee tournament hosted by UT
+            Austin, taking place <strong>March 20–21, 2027</strong>
+            at the <a href="https://maps.google.com/?q=Charles+Alan+Wright+Fields+Berry+M+Whitaker+Sports+Complex+Austin+TX" target="_blank" rel="noopener" class="about__link">Charles Alan Wright Fields at the Berry M. Whitaker Sports Complex</a>.
+            One of the premier spring invitationals on the college ultimate calendar, Centex
+            brings together top women's programs for two full days of high-quality ultimate
+            right in the heart of Austin, TX.
+          </p>
+          <p class="about__body">
+            With over a decade of history behind it, the tournament is built to challenge
+            every team — regardless of tier. Two divisions of competition mean every program
+            faces meaningful, well-matched opponents all weekend long, whether you're fighting
+            for a national bid or building your program's next chapter.
+          </p>
+
+          <div class="about__tiers">
+            <div class="tier-card tier-card--competitive">
+              <div class="tier-card__name">Tier 1 &amp; 2</div>
+              <p>Established programs with strong regional or national results competing at the highest level.</p>
+            </div>
+            <div class="tier-card tier-card--recreational">
+              <div class="tier-card__name">Tier 3</div>
+              <p>A competitive and welcoming environment built for newer and developing programs.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__photo" data-reveal data-delay="0.15">
+          <img
+            src="img/about-sideline.jpg"
+            alt="UT Longhorns flag waving against a blue sky at Centex"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-placeholder" style="display:none; aspect-ratio:4/3; min-height:240px;">
+            <span>[PHOTO: Longhorns flag]<br>Save image as img/about-sideline.jpg</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEAMS ACROSS THE COUNTRY ===================== -->
+  <section class="section teams-map" aria-labelledby="teams-heading">
+    <div class="container">
+
+      <div class="teams-map__header" data-reveal>
+        <span class="tag">Past Competitors</span>
+        <h2 class="section-title" id="teams-heading">Who's Played Centex?</h2>
+        <p class="lead">
+          Drawing 20+ teams from across the nation — including UCLA, University of Utah,
+          WashU, USC, Colorado State, Brown, and more — Centex has consistently attracted
+          top women's college programs from coast to coast. The field represents some of the
+          best ultimate played at the college level, with schools from every major region
+          competing together in Austin each spring.
+        </p>
+      </div>
+
+      <!-- Desktop: SVG map (hidden on mobile) -->
+      <figure class="teams-map__figure" aria-label="US map showing participating team locations">
+        <svg viewBox="0 0 960 560" class="teams-map__svg" xmlns="http://www.w3.org/2000/svg">
+
+          <!-- Real US map background — save attached image as img/us-map.png -->
+          <image href="img/us-map.png" x="0" y="0" width="960" height="560" preserveAspectRatio="xMidYMid meet"/>
+
+          <!-- Connection lines — team dots → Austin -->
+          <g class="map-lines">
+            <line class="map-line" x1="77"  y1="319" x2="394" y2="426"/><!-- Cal -->
+            <line class="map-line" x1="85"  y1="375" x2="394" y2="426"/><!-- UCLA -->
+            <line class="map-line" x1="85"  y1="387" x2="394" y2="426"/><!-- USC -->
+            <line class="map-line" x1="211" y1="269" x2="394" y2="426"/><!-- Utah -->
+            <line class="map-line" x1="259" y1="263" x2="394" y2="426"/><!-- CSU -->
+            <line class="map-line" x1="259" y1="280" x2="394" y2="426"/><!-- CC -->
+            <line class="map-line" x1="538" y1="280" x2="394" y2="426"/><!-- WashU -->
+            <line class="map-line" x1="835" y1="168" x2="394" y2="426"/><!-- Brown -->
+            <line class="map-line" x1="672" y1="448" x2="394" y2="426"/><!-- Florida -->
+          </g>
+
+          <!-- Austin center point -->
+          <g class="map-austin">
+            <circle cx="394" cy="426" r="11" class="map-austin__ring"/>
+            <circle cx="394" cy="426" r="5"  class="map-austin__dot"/>
+            <text x="408" y="421" class="map-austin__name">Centex</text>
+            <text x="408" y="433" class="map-austin__city">Austin, TX</text>
+          </g>
+
+          <!-- Cal (Berkeley) -->
+          <g class="map-team" style="--i:1" aria-label="Cal, California">
+            <circle class="map-dot" cx="77" cy="319" r="4"/>
+            <text text-anchor="end">
+              <tspan class="map-label__school" x="68" y="312">Cal</tspan>
+              <tspan class="map-label__state"  x="68" dy="11">California</tspan>
+            </text>
+          </g>
+
+          <!-- UCLA -->
+          <g class="map-team" style="--i:2" aria-label="UCLA, California">
+            <circle class="map-dot" cx="85" cy="375" r="4"/>
+            <text text-anchor="end">
+              <tspan class="map-label__school" x="76" y="368">UCLA</tspan>
+              <tspan class="map-label__state"  x="76" dy="11">California</tspan>
+            </text>
+          </g>
+
+          <!-- USC -->
+          <g class="map-team" style="--i:3" aria-label="USC, California">
+            <circle class="map-dot" cx="85" cy="387" r="4"/>
+            <text text-anchor="end">
+              <tspan class="map-label__school" x="76" y="398">USC</tspan>
+              <tspan class="map-label__state"  x="76" dy="11">California</tspan>
+            </text>
+          </g>
+
+          <!-- Utah -->
+          <g class="map-team" style="--i:4" aria-label="Utah, Utah">
+            <circle class="map-dot" cx="211" cy="269" r="4"/>
+            <text text-anchor="start">
+              <tspan class="map-label__school" x="219" y="262">Utah</tspan>
+              <tspan class="map-label__state"  x="219" dy="11">Utah</tspan>
+            </text>
+          </g>
+
+          <!-- Colorado State (Fort Collins) -->
+          <g class="map-team" style="--i:5" aria-label="Colorado State, Colorado">
+            <circle class="map-dot" cx="259" cy="263" r="4"/>
+            <text text-anchor="start">
+              <tspan class="map-label__school" x="267" y="254">Colorado State</tspan>
+              <tspan class="map-label__state"  x="267" dy="11">Colorado</tspan>
+            </text>
+          </g>
+
+          <!-- Colorado College (Colorado Springs) -->
+          <g class="map-team" style="--i:6" aria-label="Colorado College, Colorado">
+            <circle class="map-dot" cx="259" cy="280" r="4"/>
+            <text text-anchor="start">
+              <tspan class="map-label__school" x="267" y="290">Colorado College</tspan>
+              <tspan class="map-label__state"  x="267" dy="11">Colorado</tspan>
+            </text>
+          </g>
+
+          <!-- Washington University (St. Louis) -->
+          <g class="map-team" style="--i:7" aria-label="Washington University, Missouri">
+            <circle class="map-dot" cx="538" cy="280" r="4"/>
+            <text text-anchor="middle">
+              <tspan class="map-label__school" x="538" y="268">Washington Univ.</tspan>
+              <tspan class="map-label__state"  x="538" dy="11">Missouri</tspan>
+            </text>
+          </g>
+
+          <!-- Brown (Providence) -->
+          <g class="map-team" style="--i:8" aria-label="Brown, Rhode Island">
+            <circle class="map-dot" cx="835" cy="168" r="4"/>
+            <text text-anchor="start">
+              <tspan class="map-label__school" x="843" y="162">Brown</tspan>
+              <tspan class="map-label__state"  x="843" dy="11">Rhode Island</tspan>
+            </text>
+          </g>
+
+          <!-- Florida (Gainesville) -->
+          <g class="map-team" style="--i:9" aria-label="Florida, Florida">
+            <circle class="map-dot" cx="672" cy="448" r="4"/>
+            <text text-anchor="start">
+              <tspan class="map-label__school" x="680" y="441">Florida</tspan>
+              <tspan class="map-label__state"  x="680" dy="11">Florida</tspan>
+            </text>
+          </g>
+
+        </svg>
+
+        <figcaption class="teams-map__caption">
+          9+ schools from coast to coast — and growing
+        </figcaption>
+      </figure>
+
+
+    </div>
+  </section>
+
+  <!-- ===================== WHAT'S INCLUDED ===================== -->
+  <section class="section amenities" aria-labelledby="included-heading">
+    <div class="container">
+      <div class="amenities__header" data-reveal>
+        <span class="tag">Amenities</span>
+        <h2 class="section-title" id="included-heading">What's Included</h2>
+        <p class="lead">Everything you need to play hard, eat well, and leave with memories.</p>
+      </div>
+
+      <div class="amenities-bento">
+
+        <!-- Featured: Dance Competition -->
+        <div class="amenity-card amenity-card--primary" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Dance Competition</div>
+          <p class="amenity-card__desc">The beloved Centex tradition. Bring your best choreography — what happens off the field matters just as much as on it.</p>
+        </div>
+
+        <!-- Featured: Free Player Packs -->
+        <div class="amenity-card amenity-card--accent" data-reveal data-delay="0.1">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">FREE Player Packs &amp; Pint Glasses</div>
+          <p class="amenity-card__desc">Every player goes home with a pack and a glass. On us — no catch.</p>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="amenity-card" data-reveal data-delay="0.05">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Field Food All Weekend</div>
+          <p class="amenity-card__desc">On-site food both days so you never have to leave the fields.</p>
+        </div>
+
+        <div class="amenity-card" data-reveal data-delay="0.1">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Tournament Photographer</div>
+          <p class="amenity-card__desc">Professional shots of every game. Photos shared after the weekend.</p>
+        </div>
+
+        <div class="amenity-card" data-reveal data-delay="0.15">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Observers &amp; Athletic Trainers</div>
+          <p class="amenity-card__desc">Qualified officials and on-site trainers for fair, safe play all weekend.</p>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="amenity-card" data-reveal data-delay="0.1">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><line x1="3" y1="12" x2="8.5" y2="12"/><line x1="15.5" y1="12" x2="21" y2="12"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Discs &amp; Gear by VC Ultimate</div>
+          <p class="amenity-card__desc">Official tournament discs and equipment — provided by VC Ultimate.</p>
+        </div>
+
+        <div class="amenity-card" data-reveal data-delay="0.15">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">UT Intramural Fields</div>
+          <p class="amenity-card__desc">Premier fields at the Berry M. Whitaker Sports Complex, right in the heart of Austin.</p>
+        </div>
+
+        <div class="amenity-card" data-reveal data-delay="0.2">
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H3l1 7h2M18 9h3l-1 7h-2"/><path d="M6 9c0 4 2.5 7 6 8s6-4 6-8"/><line x1="6" y1="9" x2="18" y2="9"/><line x1="9" y1="17" x2="9" y2="20"/><line x1="15" y1="17" x2="15" y2="20"/><line x1="7" y1="20" x2="17" y2="20"/>
+            </svg>
+          </div>
+          <div class="amenity-card__title">Top-Level Competition Nationwide</div>
+          <p class="amenity-card__desc">20+ teams from across the country, two tiers — meaningful games all weekend long.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW REGISTRATION WORKS ===================== -->
+  <section class="section section--alt" id="how-it-works" aria-labelledby="reg-heading">
+    <div class="container">
+      <div class="reg-header text-center" data-reveal>
+        <span class="tag">Registration</span>
+        <h2 class="section-title" id="reg-heading">How It Works</h2>
+        <p class="lead text-center">
+          Getting your team to Centex is a three-step process.
+        </p>
+        <p class="reg-header__sub">
+          Here's what to expect after the tournament is announced.
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="step__tag-slot">
+            <span class="step__deadline">Deadline: Dec 13</span>
+          </div>
+          <div class="step__num" aria-hidden="true">1</div>
+          <div class="step__text">
+            <div class="step__title">Submit Interest</div>
+            <p class="step__body">
+              Fill out the interest form to signal your team's intent and get on the invite
+              consideration list. Opens after the tournament announcement.
+            </p>
+          </div>
+        </div>
+        <div class="step" data-reveal data-delay="0.1">
+          <div class="step__tag-slot"></div>
+          <div class="step__num" aria-hidden="true">2</div>
+          <div class="step__text">
+            <div class="step__title">Receive Invite</div>
+            <p class="step__body">
+              Selected teams get an official invitation email with tier placement,
+              tournament details, and a link to the attendance confirmation form.
+            </p>
+          </div>
+        </div>
+        <div class="step" data-reveal data-delay="0.2">
+          <div class="step__tag-slot"></div>
+          <div class="step__num" aria-hidden="true">3</div>
+          <div class="step__text">
+            <div class="step__title">Confirm &amp; Pay</div>
+            <p class="step__body">
+              Complete the confirmation form and pay the $550 bid fee through RecSports
+              by the deadline to lock in your spot.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-2">
+        <a href="register.html" class="btn btn--accent">See Full Registration Guide</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAST HIGHLIGHTS ===================== -->
+  <section class="section highlights" id="highlights" aria-labelledby="highlights-heading">
+    <div class="container">
+      <div data-reveal>
+        <span class="tag">Past Tournaments</span>
+        <h2 class="section-title" id="highlights-heading">Centex Highlights</h2>
+        <p class="highlights__intro lead">
+          More than a decade in, Centex has earned its reputation as one of the most
+          anticipated women's college ultimate tournaments of the spring season. Fierce
+          competition on the field, a legendary dance showcase off it, and the kind of
+          sideline energy that only Austin can bring — teams keep coming back because
+          Centex delivers the full experience every single time.
+        </p>
+      </div>
+
+      <div class="highlights__grid" data-reveal data-delay="0.1">
+        <div class="highlight-photo">
+          <img src="img/highlight-1.jpg" alt="Centex highlight photo 1" />
+        </div>
+        <div class="highlights__grid-right">
+          <div class="highlight-photo">
+            <img src="img/highlight-2.jpg" alt="Centex highlight photo 2" />
+          </div>
+          <div class="highlight-photo">
+            <img src="img/highlight-3.jpg" alt="Centex highlight photo 3" />
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-2">
+        <a href="https://www.instagram.com/womenscentex/" target="_blank" rel="noopener" class="btn btn--primary">
+          See More on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Centex 2027</div>
+          <p class="footer__tagline">women's college ultimate · Austin, TX</p>
+          <div class="footer-info">
+            <div class="footer-info__item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>March 20–21, 2027</span>
+            </div>
+            <div class="footer-info__item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <a href="https://maps.google.com/?q=Charles+Alan+Wright+Fields+Berry+M+Whitaker+Sports+Complex+Austin+TX" target="_blank" rel="noopener">
+                Charles Alan Wright Fields
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer__heading">Navigate</div>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Centex</a></li>
+            <li><a href="highlights.html">Highlights</a></li>
+            <li><a href="register.html">Register Your Team</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">Connect</div>
+          <div class="footer__social">
+            <a href="mailto:womenscentex@gmail.com" class="footer__social-link">
+              <span class="footer__social-icon" aria-hidden="true">✉</span>
+              womenscentex@gmail.com
+            </a>
+            <a href="https://www.instagram.com/womenscentex/" target="_blank" rel="noopener" class="footer__social-link">
+              <span class="footer__social-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              @womenscentex
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer__divider" />
+      <p class="footer__copy">
+        &copy; 2027 Centex Women's Ultimate Frisbee Tournament · UT Austin · All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== JS ===================== -->
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav__toggle');
+    const drawer = document.getElementById('mobile-drawer');
+
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      drawer.classList.toggle('is-open', !expanded);
+    });
+
+    drawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        drawer.classList.remove('is-open');
+      });
+    });
+
+    // Nav: transparent over hero, solid teal on scroll
+    const nav = document.querySelector('.nav');
+    function updateNav() {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 60);
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    // Scroll reveal — apply --reveal-delay from data-delay attribute
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    revealEls.forEach(el => {
+      if (el.dataset.delay) {
+        el.style.setProperty('--reveal-delay', el.dataset.delay + 's');
+      }
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // Counter animation for stats
+    const counterEls = document.querySelectorAll('[data-count]');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counterEls.forEach(el => counterObserver.observe(el));
+
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1200;
+      const startTime = performance.now();
+      function update(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(eased * target) + suffix;
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    }
+
+    // Map section: add .map-visible to trigger staggered team animations
+    const mapFigure = document.querySelector('.teams-map__figure');
+    if (mapFigure) {
+      const mapObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('map-visible');
+            mapObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      mapObserver.observe(mapFigure);
+    }
+  </script>
+</body>
+</html>
